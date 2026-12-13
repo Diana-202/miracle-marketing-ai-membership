@@ -1,3 +1,41 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>신청 관리</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/extra.css"></head><body><main class="admin-page"><a href="index.html">← 모집 페이지</a><h1>멤버십 신청 관리</h1><form id="login-form" class="form-card admin-login"><div class="field"><label for="email">관리자 이메일</label><input id="email" type="email" autocomplete="username" required></div><div class="field"><label for="password">비밀번호</label><input id="password" type="password" autocomplete="current-password" required></div><button class="submit-button" type="submit">로그인</button></form><section id="results" hidden><div class="admin-toolbar"><h2>신청 목록 <span id="count"></span></h2><button id="logout" type="button">로그아웃</button></div><div class="table-scroll"><table><thead><tr><th>신청 시각</th><th>이름</th><th>연락처</th><th>이메일</th></tr></thead><tbody id="rows"></tbody></table></div></section><p id="admin-status" role="status"></p></main><script src="js/admin.js" defer></script></body></html>
-
-
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#173d34">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="신청 관리">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/admin-icon-192.png">
+  <link rel="apple-touch-icon" href="assets/admin-icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra.css">
+  <title>신청 관리 | 미라클 마케팅 AI 사원</title>
+</head>
+<body>
+  <main class="admin-page">
+    <a href="index.html">← 모집 페이지</a>
+    <h1>멤버십 신청 관리</h1>
+    <div class="install-panel">
+      <p>휴대폰 홈 화면에 추가하면 앱처럼 바로 열 수 있습니다.</p>
+      <button id="install-app" type="button" hidden>관리자 앱 설치</button>
+      <p class="install-help">iPhone: Safari의 공유 메뉴에서 ‘홈 화면에 추가’ · Android: 브라우저 메뉴에서 ‘앱 설치’</p>
+    </div>
+    <form id="login-form" class="form-card admin-login">
+      <div class="field"><label for="email">관리자 이메일</label><input id="email" type="email" autocomplete="username" required></div>
+      <div class="field"><label for="password">비밀번호</label><input id="password" type="password" autocomplete="current-password" required></div>
+      <button class="submit-button" type="submit">로그인</button>
+    </form>
+    <section id="results" hidden>
+      <div class="admin-toolbar"><h2>신청 목록 <span id="count"></span></h2><button id="logout" type="button">로그아웃</button></div>
+      <div class="table-scroll"><table><thead><tr><th scope="col">신청 시각</th><th scope="col">이름</th><th scope="col">연락처</th><th scope="col">이메일</th></tr></thead><tbody id="rows"></tbody></table></div>
+    </section>
+    <p id="admin-status" role="status" aria-live="polite"></p>
+  </main>
+  <script src="js/admin.js" defer></script>
+  <script src="js/pwa.js" defer></script>
+</body>
+</html>
