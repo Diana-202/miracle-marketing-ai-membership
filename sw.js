@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miracle-admin-shell-v1';
+const CACHE_NAME = 'miracle-admin-shell-v2';
 const SHELL = ['/admin.html', '/css/style.css', '/css/extra.css', '/js/admin.js', '/js/pwa.js', '/manifest.webmanifest', '/assets/admin-icon-192.png', '/assets/admin-icon-512.png'];
 const SHELL_PATHS = new Set(SHELL);
 

@@ -14,7 +14,7 @@ login.addEventListener('submit', async (event) => {
     const config = await configResponse.json();
     const response = await fetch(`${config.url}/auth/v1/token?grant_type=password`, {
       method: 'POST',
-      headers: { apikey: config.anonKey, 'Content-Type': 'application/json' },
+      headers: { apikey: config.publishableKey, 'Content-Type': 'application/json' },
       body: JSON.stringify({ email, password })
     });
     if (!response.ok) throw new Error('이메일 또는 비밀번호를 확인해 주세요.');
@@ -50,4 +50,3 @@ document.querySelector('#logout').addEventListener('click', () => {
   document.querySelector('#rows').replaceChildren();
   status.textContent = '로그아웃했습니다.';
 });
-
